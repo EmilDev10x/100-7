@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1000-7</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0708'/%3E%3Cellipse cx='32' cy='38' rx='16' ry='19' fill='%23e8d8cf'/%3E%3Cpath d='M13 34 L16 12 L24 20 L28 8 L34 19 L42 7 L45 20 L52 14 L51 34 Q46 22 32 22 Q18 22 13 34Z' fill='%23f2ece9'/%3E%3Ccircle cx='25' cy='38' r='3' fill='%230a0708'/%3E%3Ccircle cx='39' cy='38' r='6' fill='%230a0708'/%3E%3Ccircle cx='39' cy='38' r='3.4' fill='%23c1121f'/%3E%3Cpath d='M26 51 Q32 55 38 51' stroke='%230a0708' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&display=swap">
+<style>
+:root{--bg:#0a0708;--ink:#ece6e3;--muted:#8a7f7d;--red:#c1121f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Shippori Mincho","Yu Mincho",Georgia,serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,rgba(193,18,31,.25),transparent 50%),radial-gradient(circle at 50% 30%,rgba(255,255,255,.06),transparent 35%);pointer-events:none}
+main{position:relative;z-index:1;width:min(100%,640px);padding:12px;text-align:center}
+svg{width:100%;height:auto;max-height:78vh;display:block;cursor:pointer;overflow:visible}
+h1{font-size:clamp(1.4rem,4.6vw,2rem);margin:2px 0;letter-spacing:.05em}
+p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+.q{margin-top:6px;color:var(--ink);font-size:clamp(1.05rem,3.6vw,1.3rem);font-style:italic;line-height:1.5}
+.by{margin-top:4px;letter-spacing:.08em}
+#again{margin-top:12px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:10px 22px;font:inherit;font-size:1rem;cursor:pointer;transition:background .25s,transform .25s}
+#again:hover{background:#d8202d;transform:translateY(-1px)}
+#again:active{transform:scale(.97)}
+#again:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.steam{fill:none;stroke:#cfc7c4;stroke-width:2;stroke-linecap:round;opacity:0;animation:steam 3.2s ease-in-out infinite}
+.sway{transform-origin:300px 560px;animation:sway 8s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+@keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-16px)}}
+#fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.pt{position:absolute;top:-30px;width:var(--w);height:calc(var(--w)*1.7);background:linear-gradient(160deg,#e0202e,#6e0a12);border-radius:100% 0 100% 0;opacity:0;animation:fall var(--d) linear var(--dl) infinite}
+.em{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 7px #c1121f;opacity:0;animation:rise var(--d) ease-in var(--dl) infinite}
+body::before{animation:glow 6s ease-in-out infinite}
+.tag{transform-origin:0 0;animation:tagswing 4.5s ease-in-out infinite}
+h1,.q,.by,.nick{animation:textin 1.6s ease-out both}
+h1{animation-delay:2.8s}.nick{color:#e0202e;font-size:1.15rem;letter-spacing:.2em;margin-top:2px;animation-delay:3.1s}.q{animation-delay:3.6s}.by{animation-delay:4.1s}
+@keyframes fall{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}10%{opacity:.85}100%{transform:translate3d(var(--dx),112vh,0) rotate(var(--r));opacity:0}}
+@keyframes rise{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:.9}100%{transform:translate3d(var(--dx),-105vh,0);opacity:0}}
+@keyframes glow{0%,100%{opacity:.7}50%{opacity:1}}
+@keyframes tagswing{0%,100%{transform:translate(404px,548px) rotate(3deg)}50%{transform:translate(404px,548px) rotate(13deg)}}
+@keyframes textin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pt,.em{display:none}h1,.q,.by,.nick,body::before,.tag{animation:none}.steam{animation:none;opacity:.5}.sway{animation:none}}
+</style>
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+<main>
+<svg id="s" viewBox="0 0 600 760" role="img" aria-label="Ramo de licoris radiata rojas con una blanca al centro, envuelto en papel negro con una cadena, y una taza de café humeante">
+  <g id="stems"></g>
+  <g class="sway"><g id="heads"></g></g>
+  <path d="M300 740 L196 520 Q300 556 404 520 Z" fill="#16121a" stroke="#2a2430" stroke-width="2"/>
+  <path d="M300 740 L196 520 Q250 560 300 600 Z" fill="#0f0c13"/>
+  <path d="M236 590 Q300 622 364 590 L372 614 Q300 650 228 614 Z" fill="#ece6e3"/>
+  <g id="chain"></g>
+  <g class="tag" transform="translate(404 548) rotate(8)">
+    <line x1="0" y1="0" x2="-14" y2="40" stroke="#9aa0a8" stroke-width="1.5"/>
+    <rect x="-34" y="36" width="52" height="30" rx="3" fill="#ece6e3" transform="rotate(-10 -8 50)"/>
+    <text x="-8" y="57" font-size="15" text-anchor="middle" fill="#0a0708" font-weight="700" transform="rotate(-10 -8 50)">993</text>
+  </g>
+  <g transform="translate(70 690)">
+    <path d="M0 0 H70 L62 52 Q35 62 8 52 Z" fill="#ece6e3"/>
+    <path d="M70 12 Q96 14 90 34 Q86 46 66 44" fill="none" stroke="#ece6e3" stroke-width="7"/>
+    <ellipse cx="35" cy="3" rx="35" ry="5" fill="#3a1a14"/>
+    <path class="steam" d="M22 -6 q-8 -14 0 -26" style="animation-delay:0s"/>
+    <path class="steam" d="M38 -6 q-8 -14 0 -26" style="animation-delay:1s"/>
+    <path class="steam" d="M52 -6 q-8 -14 0 -26" style="animation-delay:2s"/>
+  </g>
+</svg>
+<h1>Para Génesis</h1>
+<p class="nick">«Malahara»</p>
+<p class="q">«Si escribieras una historia conmigo como protagonista, sería una tragedia.»</p>
+<p class="by">Kaneki Ken</p>
+</main>
+<script>
+(function(){
+  var NS="http://www.w3.org/2000/svg";
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  function clamp(x){return x<0?0:x>1?1:x}
+  function eob(t){var c=1.2,c3=c+1;return 1+c3*Math.pow(t-1,3)+c*Math.pow(t-1,2)}
+  function eoc(t){return 1-Math.pow(1-t,3)}
+  function eio(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  var P="M0 0 C40 -20 100 -34 150 -12 C170 -2 178 18 172 38 C160 14 140 6 110 8 C70 10 30 8 0 0Z";
+  var pa=[-172,-132,-96,-60,-22,14], sa=[-160,-138,-116,-94,-72,-50,-28];
+  var L=[[300,150,.78,0,1],[170,250,.6,-24,0],[430,250,.6,24,0],[222,170,.55,-12,0],[380,172,.55,12,0],[120,355,.5,-38,0],[480,355,.5,38,0],[250,305,.5,-6,0],[352,305,.5,6,0]];
+  var T=5, ups=[];
+  var stems=document.getElementById("stems"),heads=document.getElementById("heads"),ch=document.getElementById("chain");
+
+  function lily(x,y,s,rot,white,start){
+    var c=white?"#f2ece9":"#c1121f", ed=white?"#b9aeaa":"#5e080f", st=white?"#e6dedb":"#c1121f";
+    var g=el("g",{transform:"translate("+x+" "+y+") rotate("+rot+") scale("+s+")"},heads);
+    pa.forEach(function(a,i){
+      var f=(a>-90)?-1:1, k=.85+((i*37)%5)/20;
+      var gg=el("g",{},g); el("path",{d:P,fill:c,stroke:ed,"stroke-width":1.2},gg);
+      var ps=start+.15+i*.12;
+      ups.push(function(t){var q=eob(clamp((t-ps)/1.5)),m=k*q;gg.setAttribute("transform","rotate("+a+") scale("+m+" "+f*m+")")});
+    });
+    sa.forEach(function(a,i){
+      var r=a*Math.PI/180,l=200+(i%3)*24,b=(a<-90?-1:1)*36;
+      var ex=Math.cos(r)*l,ey=Math.sin(r)*l-40;
+      var d="M0 0 C"+Math.cos(r)*l*.45+" "+(Math.sin(r)*l*.45-10)+" "+(Math.cos(r)*l*.8+b)+" "+(Math.sin(r)*l*.8-70)+" "+ex+" "+ey;
+      var pth=el("path",{d:d,fill:"none",stroke:st,"stroke-width":2.4,"stroke-linecap":"round"},g);
+      var len=pth.getTotalLength();pth.style.strokeDasharray=len;
+      var tip=el("ellipse",{cx:ex,cy:ey,rx:4.5,ry:8,fill:white?"#c1121f":"#f1d6d2",transform:"rotate("+(a+90)+" "+ex+" "+ey+")"},g);
+      var ss=start+1+i*.09;
+      ups.push(function(t){var q=clamp((t-ss)/1.6);pth.style.strokeDashoffset=len*(1-eio(q));tip.setAttribute("opacity",clamp((q-.8)/.2))});
+    });
+  }
+  L.forEach(function(f,i){
+    var d="M300 560 C"+(300+(f[0]-300)*.2)+" 480 "+(f[0]-(f[0]-300)*.1)+" "+(f[1]+160)+" "+f[0]+" "+f[1];
+    var sp=el("path",{d:d,stroke:f[4]?"#b8c2b4":"#2f4033","stroke-width":f[4]?6:5,fill:"none","stroke-linecap":"round"},stems);
+    var len=sp.getTotalLength();sp.style.strokeDasharray=len;
+    var s0=i*.1;
+    ups.push(function(t){sp.style.strokeDashoffset=len*(1-eoc(clamp((t-s0)/1.3)))});
+    lily(f[0],f[1],f[2],f[3],f[4],.6+i*.22);
+  });
+  for(var i=0;i<9;i++){
+    var t=i/8,x=204+t*192,y=522+Math.sin(t*Math.PI)*56+t*10-10;
+    el("ellipse",{cx:x,cy:y,rx:15,ry:7,fill:"none",stroke:"#9aa0a8","stroke-width":3.2,transform:"rotate("+(i%2?72:-18)+" "+x+" "+y+")"},ch);
+  }
+
+  var tau=0,raf=0,reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function render(t){for(var i=0;i<ups.length;i++)ups[i](t)}
+  function run(from,to,dur,ease,done){
+    cancelAnimationFrame(raf);var t0=performance.now();
+    (function step(now){
+      var u=clamp((now-t0)/dur);tau=from+(to-from)*ease(u);render(tau);
+      if(u<1)raf=requestAnimationFrame(step);else if(done)done();
+    })(t0);
+  }
+  function lin(u){return u}
+  function bloomIn(){run(0,T,T*1000,lin)}
+  function replay(){
+    if(reduce){render(T);return}
+    if(tau>.05)run(tau,0,Math.max(600,1100*tau/T),eio,bloomIn);else bloomIn();
+  }
+  render(0);
+  if(reduce){tau=T;render(T)}else bloomIn();
+  document.getElementById("s").addEventListener("pointerup",replay);
+  if(!reduce){
+    var fx=document.getElementById("fx"),R=Math.random;
+    for(var j=0;j<18;j++){var p=document.createElement("i");p.className="pt";
+      p.style.cssText="left:"+R()*100+"%;--w:"+(6+R()*9)+"px;--d:"+(9+R()*9)+"s;--dl:"+(-R()*16)+"s;--dx:"+((R()-.5)*180)+"px;--r:"+(R()*720-360)+"deg";fx.appendChild(p)}
+    for(var k=0;k<16;k++){var e=document.createElement("i");e.className="em";
+      e.style.cssText="left:"+R()*100+"%;--d:"+(8+R()*8)+"s;--dl:"+(-R()*14)+"s;--dx:"+((R()-.5)*80)+"px";fx.appendChild(e)}
+  }
+  
+})();
+</script>
+</body>
+</html>
